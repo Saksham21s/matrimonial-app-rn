@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+*.expo-web-report*
+web-build/
+
+# React Native
+*.jsbundle
+*.bundle
+
+# Metro
+.metro-health-check*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.orig
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Build
+ios/Pods/
+android/.gradle/
+android/app/build/
+android/build/
+*.apk
+*.aab
+*.hprof
+
+# Testing
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Cache
+.gradle/
+*.tsbuildinfo

@@ -1,0 +1,28 @@
+{
+  "name": "MatrimonialApp",
+  "displayName": "MatrimonialApp",
+  "expo": {
+    "name": "Matrimonial App",
+    "slug": "matrimonial-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.matrimonialapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.matrimonialapp"
+    },
+    "plugins": [
+      "react-native-reanimated"
+    ]
+  }
+}
