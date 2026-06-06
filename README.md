@@ -1,4 +1,4 @@
-# Matrimoon Application -- Engineering Architecture & Developer Documentation
+# Matrimonial Application -- Engineering Architecture & Developer Documentation
 
 ## A Production-Grade React Native Social Discovery Platform
 
